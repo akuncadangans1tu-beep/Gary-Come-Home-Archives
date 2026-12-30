@@ -1,0 +1,73 @@
+name: Submit a dub
+description: Suggest a fandub, a newer dub, or an alternate version for review.
+title: "[Dub submission] Language — version"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing! This form creates a public issue for maintainer review.
+        It does not upload your recording to the website or publish it automatically.
+        You need a GitHub account to submit. Please do not include private information.
+  - type: input
+    id: language
+    attributes:
+      label: Language and region
+      description: Include the language, country or region, and dialect if known.
+      placeholder: Indonesian (Indonesia)
+    validations:
+      required: true
+  - type: dropdown
+    id: version_type
+    attributes:
+      label: Type of recording
+      options:
+        - Fandub
+        - Newer official dub
+        - Alternate or older official dub
+        - Correction or replacement for an existing clip
+        - Other or unsure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version details
+      description: Identify the dub, release year, studio, broadcaster, or distinguishing details. Say unknown if unsure.
+      placeholder: My fandub, recorded in 2026
+    validations:
+      required: true
+  - type: input
+    id: audio_url
+    attributes:
+      label: Audio download link
+      description: Provide an HTTPS link the maintainer can access without your password. Prefer a direct audio download. Keep it available until review is complete.
+      placeholder: https://example.com/my-dub.opus
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Public credit
+      description: Optional display name and credit URL. Leave blank if you do not want a public credit. Do not post private contact details.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Recording notes and timestamps
+      description: Mention the source, duration, any other languages, editing needed, and where the final reaction and slap occur. If relevant, identify the existing clip this replaces.
+  - type: textarea
+    id: permission
+    attributes:
+      label: Permission or legal basis for sharing
+      description: Explain your permission or other applicable legal basis for distributing the recording. A source link or credit alone is not permission. Do not post private documents here.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Before submitting
+      options:
+        - label: I confirm that I have permission or another applicable legal basis to share this recording and authorize its inclusion in this repository and website to the extent of my rights.
+          required: true
+        - label: I understand that this issue and its links are public, and that submission does not guarantee acceptance or automatic publication.
+          required: true
+          
