@@ -1,0 +1,4 @@
+project_id = "gary-come-home-archives"
+
+[functions.audio-link]
+verify_jwt = false

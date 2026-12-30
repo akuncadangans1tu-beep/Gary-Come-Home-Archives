@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Admin — Gary Come Home Archives</title>
+  <style>
+    body{max-width:850px;margin:32px auto;padding:0 16px;color:#222;background:#fff;font:17px/1.55 Georgia,serif}h1,h2{line-height:1.2}a{color:#004a99}label{display:block;margin:14px 0}input:not([type=checkbox]),textarea,select{box-sizing:border-box;display:block;width:100%;padding:8px;margin-top:4px;font:inherit}textarea{min-height:100px}button{font:inherit;padding:6px 12px;margin:4px 8px 4px 0;cursor:pointer}fieldset{margin:20px 0;border:1px solid #bbb}pre{white-space:pre-wrap}audio{width:100%}.hint{font-size:.9em;color:#444}#status{white-space:pre-wrap;border-left:3px solid #777;padding-left:12px}li{margin:10px 0}#subtitles{font-family:monospace}button:disabled{cursor:wait;opacity:.6}[hidden]{display:none!important}
+  </style>
+</head>
+<body>
+  <h1>Archive admin</h1>
+  <p><a href="index.html">Back to the archive</a></p>
+  <p>Manage recordings, separate dub versions, lyrics, and timed subtitles. New entries are drafts until you publish them.</p>
+  <p id="status" role="status" aria-live="polite">Checking configuration…</p>
+  <noscript>This admin page needs JavaScript. Do not use it on a shared computer.</noscript>
+  <section id="signin">
+    <h2>Administrator sign-in</h2>
+    <form id="login-form">
+      <label>Email <input id="email" type="email" autocomplete="username" required></label>
+      <label>Password <input id="password" type="password" autocomplete="current-password" required></label>
+      <button>Sign in</button>
+    </form>
+    <p class="hint">No public registration. Your account must be created and granted administrator access in Supabase first. Session credentials are stored only in this tab's session storage; sign out when finished.</p>
+  </section>
+  <div id="workspace" hidden>
+    <button id="logout" type="button">Sign out</button>
+    <section>
+      <h2>Recordings</h2>
+      <label>Find a recording <input id="search" type="search" placeholder="Title, language, broadcaster, or version"></label>
+      <button id="new" type="button">Add a recording</button>
+      <button id="reload" type="button">Refresh list</button>
+      <p id="list-count"></p>
+      <ul id="recordings"></ul>
+    </section>
+    <form id="editor" hidden>
+      <fieldset>
+        <legend id="editor-title">Recording</legend>
+        <p id="record-id" class="hint"></p>
+        <label>Title <input id="title" maxlength="200" required></label>
+        <label>Language / region <input id="language" maxlength="100" required></label>
+        <label>Version <input id="version" maxlength="200" placeholder="EBS, Nickelodeon, fandub, or Version 1 if unverified"></label>
+        <label>Broadcaster / studio <input id="broadcaster" maxlength="200" placeholder="Only state an identity you have verified"></label>
+        <label>Credits <textarea id="credits" maxlength="2000"></textarea></label>
+        <label>Description <textarea id="description" maxlength="10000"></textarea></label>
+        <label>Sort order <input id="sort_order" type="number" step="1" min="-2147483648" max="2147483647" value="0" required></label>
+        <h3>Audio</h3>
+        <p id="audio-current" class="hint"></p>
+        <label>Upload / replace audio (25 MB maximum)
+          <input id="audio-file" type="file" accept=".opus,.mp3,.ogg,.wav,.m4a,.flac">
+        </label>
+        <p class="hint">Uploaded files are private in Supabase. Replacing audio does not automatically retime subtitles. Audio is not transcoded or automatically trimmed.</p>
+        <label>Or use an existing HTTPS audio URL <input id="legacy_url" type="url" placeholder="https://…"></label>
+        <p class="hint">External/GitHub-hosted URLs stay publicly accessible independently of this catalog. Entering a URL changes the source; leave the existing value alone to retain it. A file upload takes priority.</p>
+        <button id="preview" type="button">Preview saved audio</button>
+        <audio id="preview-player" controls preload="none" hidden></audio>
+        <h3>Lyrics / transcript</h3>
+        <label>Plain text <textarea id="lyrics" maxlength="100000" rows="8" placeholder="Enter reviewed lyrics or a transcript. Nothing is generated automatically."></textarea></label>
+        <h3>Timed subtitles</h3>
+        <label>Import a WebVTT file <input id="vtt-file" type="file" accept=".vtt,text/vtt"></label>
+        <label>WebVTT text <textarea id="subtitles" maxlength="200000" rows="10" placeholder="WEBVTT&#10;&#10;00:00.000 --> 00:02.000&#10;First subtitle line"></textarea></label>
+        <button id="check-vtt" type="button">Check subtitle timing syntax</button>
+        <p class="hint">This checks syntax, not transcription accuracy, translation, or synchronization. Review each dub's wording and timing separately.</p>
+        <label><input id="published" type="checkbox"> Published — show on the public site</label>
+        <label><input id="rights" type="checkbox" required> I have reviewed this content and have permission or another applicable legal basis to distribute it.</label>
+        <button type="submit">Save recording</button>
+        <button id="cancel" type="button">Close editor</button>
+        <button id="unpublish" type="button">Unpublish saved recording</button>
+        <button id="delete" type="button">Delete saved recording…</button>
+      </fieldset>
+    </form>
+    <section>
+      <h2>Initial migration and backup</h2>
+      <p>Import the supplied 35 existing scene entries once. This registers their current GitHub audio URLs; it does not copy the audio into private storage or verify that those URLs exist.</p>
+      <button id="import" type="button">Import existing 35 entries…</button>
+      <button id="export" type="button">Export catalog metadata</button>
+      <p class="hint">Export includes drafts and text, not audio files, passwords, or session tokens. Keep private backups of original audio as well. To make an imported file private, replace it with an upload, then remove its old public GitHub file yourself.</p>
+    </section>
+  </div>
+  <script type="module" src="admin.js"></script>
+</body>
+</html>

@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="description" content="Thirty-five separate dub-version clips across thirty languages. Listen or download, without the clutter.">
   <title>Gary Come Home Archives</title>
   <style>
@@ -18,11 +19,11 @@
 <body id="top">
   <header>
     <h1>Gary Come Home Archives</h1>
-    <p>35 separate versions across 30 languages. Pick one and press play.</p>
+    <p id="catalog-summary">Separate dub versions, lyrics, and subtitles.</p>
     <p><a href="#submit-a-dub">Submit your own dub or another version.</a></p>
     <p>Clips from the <i>SpongeBob SquarePants</i> “Gary Come Home” scene. Distinct source versions are kept separate, including the two Korean dubs. Music and sound effects are included.</p>
-    <p><a href="language_audios_under_25MB.zip" download>Download all 35 versions as a ZIP</a> (19.88 MB).</p>
-    <p>Opus audio, stereo, variable bitrate with a 48 kbps target. Nothing plays or preloads until you ask it to.</p>
+    <p><a href="language_audios_under_25MB.zip" download>Download the original 35-clip ZIP</a> (19.88 MB). This snapshot does not include later admin changes.</p>
+    <p>The original collection uses stereo Opus at a 48 kbps VBR target. Later entries may use other audio formats. Playback is loaded on demand.</p>
   </header>
   <section id="submit-a-dub" aria-labelledby="submit-title">
     <h2 id="submit-title">Submit a dub.</h2>
@@ -33,7 +34,8 @@
     <p><a href="https://github.com/akuncadangans1tu-beep/Gary-Come-Home-Archives/blob/HEAD/CONTRIBUTING.md">Submission guidelines</a></p>
   </section>
   <p>“Version 1” and “Version 2” follow the order in the source recording. They are not confirmed broadcaster or release labels. <a href="MANIFEST.txt">Source timestamps and version notes</a>.</p>
-  <main aria-label="Audio clips">
+  <p id="catalog-status" role="status" aria-live="polite"></p>
+  <main id="catalog" aria-label="Audio clips">
     <section aria-labelledby="arabic">
       <h2 id="arabic">Arabic</h2>
       <audio controls preload="none" aria-label="Arabic audio">
@@ -327,9 +329,10 @@
   </main>
   <footer>
     <p>If your browser cannot play Opus, download the file and open it in an Opus-compatible player such as VLC.</p>
-    <p>The clips were checked with automated transcription and visual signal inspection, not a human listening audit. Language labels may contain errors.</p>
+    <p>The original 35 clips were checked with automated transcription and visual signal inspection, not a human listening audit. Later entries require their own review. Language and broadcaster labels may contain errors.</p>
     <p>The underlying audio belongs to its respective rights holders. No ownership or license to the original material is claimed.</p>
-    <p><a href="#top">Back to top</a></p>
+    <p><a href="#top">Back to top</a> · <a href="admin.html">Admin sign-in</a></p>
   </footer>
+  <script type="module" src="catalog.js"></script>
 </body>
 </html>

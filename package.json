@@ -1,0 +1,6 @@
+{
+  "name": "gary-come-home-admin",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test tests/vtt.test.js" }
+}
