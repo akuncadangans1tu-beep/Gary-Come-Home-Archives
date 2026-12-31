@@ -29,6 +29,7 @@
     <button id="logout" type="button">Sign out</button>
     <section>
       <h2>Recordings</h2>
+      <label>Filter by song <select id="admin-song-filter"></select></label>
       <label>Find a recording <input id="search" type="search" placeholder="Title, language, broadcaster, or version"></label>
       <button id="new" type="button">Add a recording</button>
       <button id="reload" type="button">Refresh list</button>
@@ -39,6 +40,7 @@
       <fieldset>
         <legend id="editor-title">Recording</legend>
         <p id="record-id" class="hint"></p>
+        <label>Song / OST <select id="song_key" required></select></label>
         <label>Title <input id="title" maxlength="200" required></label>
         <label>Language / region <input id="language" maxlength="100" required></label>
         <label>Version <input id="version" maxlength="200" placeholder="EBS, Nickelodeon, fandub, or Version 1 if unverified"></label>
@@ -72,6 +74,14 @@
       </fieldset>
     </form>
     <section>
+      <h2>Import Best Day Ever as private drafts</h2>
+      <p>Extract the supplied 53-clip ZIP. Select all 53 .opus files from its audio folder below (not the ZIP or original AAC). Files are matched by exact name, size and SHA-256. Existing imported IDs are skipped, never overwritten.</p>
+      <label>Best Day Ever audio files <input id="bulk-files" type="file" accept=".opus" multiple></label>
+      <label><input id="bulk-rights" type="checkbox"> I have permission or another applicable legal basis to upload these recordings. I will review the provisional labels and cuts before publication.</label>
+      <button id="bulk-import" type="button">Upload Best Day Ever as drafts…</button>
+      <p class="hint">One file at a time; keep this tab open. Already saved drafts are retained if interrupted. Reselect the files to resume. Nothing is published automatically. Do not edit the same records in another tab during import.</p>
+    </section>
+    <section>
       <h2>Initial migration and backup</h2>
       <p>Import the supplied 35 existing scene entries once. This registers their current GitHub audio URLs; it does not copy the audio into private storage or verify that those URLs exist.</p>
       <button id="import" type="button">Import existing 35 entries…</button>
@@ -79,6 +89,6 @@
       <p class="hint">Export includes drafts and text, not audio files, passwords, or session tokens. Keep private backups of original audio as well. To make an imported file private, replace it with an upload, then remove its old public GitHub file yourself.</p>
     </section>
   </div>
-  <script type="module" src="admin.js"></script>
+  <script type="module" src="admin.js?v=songs-1"></script>
 </body>
 </html>

@@ -1,12 +1,41 @@
+import { DEFAULT_SONG, validSong, songTitle, populateSongs } from './songs.js';
 import { configured, ensureConfig, request, httpsURL, parseVTT } from './api.js';
 const catalog=document.getElementById('catalog'),status=document.getElementById('catalog-status');
 function el(tag,text){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e;}
 const blobs=[];
+const selector=document.getElementById('song-filter');
+const staticNodes=[...catalog.childNodes];
+let allRows=[],ready=false;
+populateSongs(selector);
+const initial=new URL(location.href).searchParams.get('song');
+selector.value=validSong(initial)?initial:DEFAULT_SONG;
+selector.disabled=false;
+function releasePlayers(){
+  catalog.querySelectorAll('audio').forEach(a=>{a.pause();a.removeAttribute('src');a.querySelectorAll('source').forEach(s=>s.removeAttribute('src'));a.load();});
+  blobs.splice(0).forEach(url=>URL.revokeObjectURL(url));
+}
+function choose(){
+  const key=selector.value;
+  document.getElementById('song-title').textContent=songTitle(key);
+  document.getElementById('gary-snapshot').hidden=key!==DEFAULT_SONG;
+  if(configured){if(ready)render(allRows.filter(r=>r.song_key===key));}
+  else{
+    // Keep legacy native source elements intact when switching the static view.
+    catalog.querySelectorAll('audio').forEach(a=>a.pause());
+    catalog.replaceChildren();
+    if(key===DEFAULT_SONG){catalog.append(...staticNodes);document.getElementById('catalog-summary').textContent='35 original Gary Come Home clips (static snapshot).';}
+    else{catalog.append(el('p','Best Day Ever needs the configured database catalog.'));document.getElementById('catalog-summary').textContent='No static Best Day Ever collection is installed.';}
+  }
+}
+selector.addEventListener('change',()=>{
+  const url=new URL(location.href);url.searchParams.set('song',selector.value);history.replaceState(null,'',url);
+  choose();
+});
 function render(rows){
-  catalog.replaceChildren();
+  releasePlayers();catalog.replaceChildren();
   const languages=new Set(rows.map(r=>r.language));
-  document.getElementById('catalog-summary').textContent=`${rows.length} published versions across ${languages.size} language labels.`;
-  if(!rows.length){catalog.append(el('p','No recordings have been published yet.'));return;}
+  document.getElementById('catalog-summary').textContent=`${songTitle(selector.value)}: ${rows.length} published versions across ${languages.size} language labels.`;
+  if(!rows.length){catalog.append(el('p','No recordings have been published for this song yet.'));return;}
   for(const r of rows){
     const section=el('section');const id='dub-'+r.id;section.setAttribute('aria-labelledby',id);
     const h=el('h2',r.title);h.id=id;section.append(h);
@@ -32,6 +61,7 @@ function render(rows){
       load.disabled=true;note.textContent='Getting playback link…';
       try{
         const d=await request('/functions/v1/audio-link',{method:'POST',body:{id:r.id}});
+        if(!section.isConnected)return; // Song switched while the link was loading.
         const url=httpsURL(d.url);if(!url)throw new Error('No valid playback URL was returned.');
         audio.src=url;audio.hidden=false;download.href=url;download.hidden=false;
         load.textContent='Reload audio link';note.textContent='Ready. Downloaded copies are independent of later catalog changes.';
@@ -53,7 +83,10 @@ if(!configured){
   catalog.replaceChildren();status.textContent='Loading published recordings…';
   (async()=>{try{
     ensureConfig();
-    const rows=await request('/rest/v1/dubs?select=id,title,language,version,broadcaster,credits,description,lyrics,subtitles,sort_order&published=eq.true&order=sort_order.asc,title.asc');
-    render(rows);status.textContent='';
+    const rows=await request('/rest/v1/dubs?select=id,song_key,title,language,version,broadcaster,credits,description,lyrics,subtitles,sort_order&published=eq.true&order=sort_order.asc,title.asc');
+    if(rows.some(r=>!validSong(r.song_key)))throw new Error('Song grouping is missing or invalid. Apply migration 002 first.');
+    allRows=rows;ready=true;choose();status.textContent='';
   }catch(e){status.textContent='The catalog could not be loaded. Please try again later. '+e.message;}})();
 }
+
+choose();

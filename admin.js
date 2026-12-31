@@ -1,7 +1,10 @@
+import { DEFAULT_SONG, validSong, songTitle, populateSongs } from './songs.js';
+import { importBestDayEver } from './bulk-import.js';
 import { configured, ensureConfig, request, login, logout, checkAdmin, hasSession, signAdminAudio, objectPath, httpsURL, parseVTT } from './api.js';
 const $=id=>document.getElementById(id);
 let rows=[], current=null, dirty=false, busy=false, previewURL='';
-const editable=['title','language','version','broadcaster','credits','description','lyrics','subtitles','legacy_url','sort_order'];
+populateSongs($('admin-song-filter'),{all:true});populateSongs($('song_key'));
+const editable=['song_key','title','language','version','broadcaster','credits','description','lyrics','subtitles','legacy_url','sort_order'];
 function say(message){$('status').textContent=message;}
 function mode(signedIn){$('signin').hidden=signedIn;$('workspace').hidden=!signedIn;}
 async function task(fn){
@@ -14,15 +17,16 @@ async function task(fn){
 async function load(){rows=await request('/rest/v1/dubs?select=*&order=sort_order.asc,title.asc',{},true);render();}
 function render(){
   const q=$('search').value.trim().toLocaleLowerCase();const list=$('recordings');list.replaceChildren();
-  const found=rows.filter(r=>[r.title,r.language,r.version,r.broadcaster].join(' ').toLocaleLowerCase().includes(q));
+  const group=$('admin-song-filter').value;
+  const found=rows.filter(r=>(!group||r.song_key===group)&&[songTitle(r.song_key),r.title,r.language,r.version,r.broadcaster].join(' ').toLocaleLowerCase().includes(q));
   $('list-count').textContent=`${found.length} shown / ${rows.length} total; ${rows.filter(r=>r.published).length} published.`;
-  for(const r of found){const li=document.createElement('li');const b=document.createElement('button');b.type='button';b.textContent=r.title;b.addEventListener('click',()=>{if(discard())open(r);});li.append(b,document.createTextNode(` ${r.published?'Published':'Draft'} · ${r.language}${r.version?' · '+r.version:''}`));list.append(li);}
+  for(const r of found){const li=document.createElement('li');const b=document.createElement('button');b.type='button';b.textContent=r.title;b.addEventListener('click',()=>{if(discard())open(r);});li.append(b,document.createTextNode(` ${r.published?'Published':'Draft'} · ${songTitle(r.song_key)} · ${r.language}${r.version?' · '+r.version:''}`));list.append(li);}
 }
 function discard(){return !dirty||confirm('Discard unsaved changes?');}
 function stopPreview(){const a=$('preview-player');a.pause();a.removeAttribute('src');a.load();a.hidden=true;previewURL='';}
 function open(r=null){
   stopPreview();current=r?{...r}:null;
-  for(const k of editable)$(k).value=r?.[k]??(k==='sort_order'?0:'');
+  for(const k of editable)$(k).value=r?.[k]??(k==='sort_order'?0:k==='song_key'?($('admin-song-filter').value||DEFAULT_SONG):'');
   $('published').checked=Boolean(r?.published);$('rights').checked=false;
   $('audio-file').value='';$('vtt-file').value='';
   $('editor-title').textContent=r?'Edit recording':'New recording';
@@ -33,6 +37,7 @@ function open(r=null){
 $('editor').addEventListener('input',()=>dirty=true);
 window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
 $('search').addEventListener('input',render);
+$('admin-song-filter').addEventListener('change',render);
 $('new').addEventListener('click',()=>{if(discard())open();});
 $('cancel').addEventListener('click',()=>{if(discard()){stopPreview();$('editor').hidden=true;dirty=false;}});
 $('reload').addEventListener('click',()=>task(async()=>{await load();say('List refreshed. Unsaved editor content was not changed.');}));
@@ -53,6 +58,7 @@ function payload(){
   const p={};for(const k of editable)p[k]=$(k).value;
   for(const k of ['title','language','version','broadcaster','credits','description'])p[k]=p[k].trim();
   if(!p.title||!p.language)throw new Error('A title and language are required.');
+  if(!validSong(p.song_key))throw new Error('Choose a valid song. Install migration 002 before saving.');
   p.sort_order=Number(p.sort_order);if(!Number.isInteger(p.sort_order)||p.sort_order< -2147483648||p.sort_order>2147483647)throw new Error('Sort order must be a 32-bit integer.');
   parseVTT(p.subtitles);
   p.published=$('published').checked;
@@ -116,6 +122,19 @@ $('import').addEventListener('click',()=>{
   });
 });
 $('export').addEventListener('click',()=>task(async()=>{
-  await load();const blob=new Blob([JSON.stringify(rows,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='gary-catalog-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);say('Metadata backup downloaded. Audio files are not included.');
+  await load();const blob=new Blob([JSON.stringify(rows,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='song-catalog-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);say('Metadata backup downloaded. Audio files are not included.');
 }));
+$('bulk-import').addEventListener('click',()=>{
+  if(!discard())return;
+  const files=[...$('bulk-files').files];
+  if(!$('bulk-rights').checked)return say('Confirm upload permission and review responsibility first.');
+  if(!files.length)return say('Select the extracted Best Day Ever .opus files first.');
+  if(!confirm('Upload matching Best Day Ever files to private storage and create drafts only? Existing IDs will not be changed.'))return;
+  task(async()=>{
+    dirty=false;stopPreview();$('editor').hidden=true;
+    const summary=await importBestDayEver(files,say);
+    await load();$('admin-song-filter').value='best-day-ever';render();
+    say(`Import finished: ${summary.created} new drafts; ${summary.skipped} existing entries skipped. Review each recording and publish deliberately.`);
+  });
+});
 (async()=>{try{ensureConfig();if(hasSession()){await checkAdmin();mode(true);await load();say('Administrator session restored.');}else say('Sign in with your pre-created administrator account.');}catch(e){mode(false);say(e.message);}})();

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <meta name="description" content="Thirty-five separate dub-version clips across thirty languages. Listen or download, without the clutter.">
+  <meta name="description" content="Separate SpongeBob song dub versions, lyrics, and subtitles. Listen or download, without the clutter.">
   <title>Gary Come Home Archives</title>
   <style>
     body { max-width: 680px; margin: 40px auto; padding: 0 16px; color: #222; background: #fff; font: 18px/1.6 Georgia, serif; }
@@ -13,27 +13,33 @@
     audio { display: block; width: 100%; margin: 12px 0 4px; }
     a { color: #004a99; }
     a:visited { color: #663399; }
+    [hidden] { display:none!important; }
+    select { font:inherit; padding:4px; max-width:100%; }
     footer { border-top: 1px solid #ccc; margin-top: 40px; padding-top: 16px; font-size: 16px; }
   </style>
 </head>
 <body id="top">
   <header>
     <h1>Gary Come Home Archives</h1>
+    <p>Separate collections for Gary Come Home and Best Day Ever.</p>
+    <label for="song-filter">Choose a song:</label>
+    <select id="song-filter" disabled><option value="gary-come-home">Gary Come Home</option><option value="best-day-ever">Best Day Ever</option></select>
+    <h2 id="song-title">Gary Come Home</h2>
     <p id="catalog-summary">Separate dub versions, lyrics, and subtitles.</p>
     <p><a href="#submit-a-dub">Submit your own dub or another version.</a></p>
-    <p>Clips from the <i>SpongeBob SquarePants</i> “Gary Come Home” scene. Distinct source versions are kept separate, including the two Korean dubs. Music and sound effects are included.</p>
-    <p><a href="language_audios_under_25MB.zip" download>Download the original 35-clip ZIP</a> (19.88 MB). This snapshot does not include later admin changes.</p>
+    <p>Clips from <i>SpongeBob SquarePants</i>. Each song has its own collection. Distinct dub versions stay separate; scene music and sound effects may be included.</p>
+    <p id="gary-snapshot"><a href="language_audios_under_25MB.zip" download>Download the original 35-clip ZIP</a> (19.88 MB). This snapshot does not include later admin changes.</p>
     <p>The original collection uses stereo Opus at a 48 kbps VBR target. Later entries may use other audio formats. Playback is loaded on demand.</p>
   </header>
   <section id="submit-a-dub" aria-labelledby="submit-title">
     <h2 id="submit-title">Submit a dub.</h2>
     <p>Made a fandub? Found a newer dub or an alternate version? Send it in for review.</p>
     <p><a href="https://github.com/akuncadangans1tu-beep/Gary-Come-Home-Archives/issues/new?template=submit-dub.yml">Submit a dub on GitHub</a></p>
-    <p>You will need a GitHub account. Include the language, version details, an audio download link, and any credit you want displayed. Only share recordings you are authorized to distribute.</p>
+    <p>You will need a GitHub account. Include the song title, language, version details, an audio download link, and any credit you want displayed. Only share recordings you are authorized to distribute.</p>
     <p>Submissions are public. Do not include passwords or private information. Nothing is added to this site automatically; the maintainer reviews each submission first.</p>
     <p><a href="https://github.com/akuncadangans1tu-beep/Gary-Come-Home-Archives/blob/HEAD/CONTRIBUTING.md">Submission guidelines</a></p>
   </section>
-  <p>“Version 1” and “Version 2” follow the order in the source recording. They are not confirmed broadcaster or release labels. <a href="MANIFEST.txt">Source timestamps and version notes</a>.</p>
+  <p>“Version 1” and “Version 2” follow the order in the source recording. They are not confirmed broadcaster or release labels. <a href="MANIFEST.txt">Original Gary Come Home timestamps and version notes</a>.</p>
   <p id="catalog-status" role="status" aria-live="polite"></p>
   <main id="catalog" aria-label="Audio clips">
     <section aria-labelledby="arabic">
@@ -333,6 +339,6 @@
     <p>The underlying audio belongs to its respective rights holders. No ownership or license to the original material is claimed.</p>
     <p><a href="#top">Back to top</a> · <a href="admin.html">Admin sign-in</a></p>
   </footer>
-  <script type="module" src="catalog.js"></script>
+  <script type="module" src="catalog.js?v=songs-1"></script>
 </body>
 </html>

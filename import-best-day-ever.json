@@ -1,0 +1,956 @@
+[
+  {
+    "id": "03584095-1311-51df-9ec6-862bdc3a8bd1",
+    "filename": "01-English-Source-01.opus",
+    "bytes": 423734,
+    "sha256": "e37c40119c73e934d45e7deb4cc0be0bb36fc598e9b57d3d2af17ad6987c2dfb",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "01 — English (unverified)",
+      "language": "English",
+      "version": "Source 01",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 01, 00:00.000–01:09.828 (69.828 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 1
+    }
+  },
+  {
+    "id": "8cc6e2a0-11c3-5a12-b47d-8311cabd0a0d",
+    "filename": "02-Arabic-Source-02.opus",
+    "bytes": 416955,
+    "sha256": "13a51811e520917f124682f4a89e9fbabd48863cec3e090140beb8bb73f88b36",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "02 — Arabic (unverified)",
+      "language": "Arabic",
+      "version": "Source 02",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 02, 01:09.828–02:13.050 (63.222 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 2
+    }
+  },
+  {
+    "id": "644c2183-d3cb-517e-896f-47a800951fc1",
+    "filename": "03-Bengali-Source-03.opus",
+    "bytes": 529154,
+    "sha256": "befd69601045138c3c8ce4bde051e5711aa30ab6f672625306e21e843ef9a418",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "03 — Bengali (unverified)",
+      "language": "Bengali",
+      "version": "Source 03",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 03, 02:13.050–03:16.123 (63.073 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 3
+    }
+  },
+  {
+    "id": "dd2595a8-7efe-59c5-9137-0c3983673cc1",
+    "filename": "04-Portuguese-Version-01.opus",
+    "bytes": 422177,
+    "sha256": "c4d7446ed9535b1199b8685a400ef6ab14f59ccbd0e9f6241d0d781dc3eef0ea",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "04 — Portuguese (unverified)",
+      "language": "Portuguese",
+      "version": "Version 01",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 04, 03:16.123–04:21.365 (65.242 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 4
+    }
+  },
+  {
+    "id": "0b16c373-6beb-552d-9da6-e17051d369ab",
+    "filename": "05-Bulgarian-Version-01.opus",
+    "bytes": 439362,
+    "sha256": "8a6ac57d2fb563071ac9db2d127c7b66a459da80948e4e5d6217456108814f84",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "05 — Bulgarian (unverified)",
+      "language": "Bulgarian",
+      "version": "Version 01",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 05, 04:21.365–05:26.808 (65.443 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 5
+    }
+  },
+  {
+    "id": "31200a0c-a8b8-5fcc-ab1b-48b841860b63",
+    "filename": "06-Bulgarian-Version-02.opus",
+    "bytes": 358523,
+    "sha256": "d39d20a5eda88f04c881119fdd0b2099d8e2225bff67b23141d9145a2fb364a4",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "06 — Bulgarian (unverified)",
+      "language": "Bulgarian",
+      "version": "Version 02",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 06, 05:26.808–06:29.268 (62.460 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 6
+    }
+  },
+  {
+    "id": "b5ee2454-c61a-5d3d-83e8-e3e9040b4956",
+    "filename": "07-Spanish-Version-01.opus",
+    "bytes": 398846,
+    "sha256": "8f0669a77f58ce69e68df0e45c703ebb4c7759c65af08b81ec541da79d8054e1",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "07 — Spanish (unverified)",
+      "language": "Spanish",
+      "version": "Version 01",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 07, 06:29.268–07:31.700 (62.432 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 7
+    }
+  },
+  {
+    "id": "b0993e6b-15c3-5d50-ba85-7a17e7060683",
+    "filename": "08-Unverified-Source-08.opus",
+    "bytes": 399493,
+    "sha256": "94d596ec4ac582854be27e6d5bf8a3abebe248d3f2938bf1cbde52a4fea2f8a8",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "08 — Belum terverifikasi (unverified)",
+      "language": "Belum terverifikasi",
+      "version": "Source 08",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 08, 07:31.700–08:34.553 (62.853 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 8
+    }
+  },
+  {
+    "id": "32cd1d3c-af06-5625-9b99-c2b3a8e85c4e",
+    "filename": "09-Unverified-Source-09.opus",
+    "bytes": 423962,
+    "sha256": "3f2bccb8f87bee50dfc5ae843d6c287ef2ae8448c7b82de873666704f0e743cc",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "09 — Belum terverifikasi (unverified)",
+      "language": "Belum terverifikasi",
+      "version": "Source 09",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 09, 08:34.553–09:40.057 (65.504 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 9
+    }
+  },
+  {
+    "id": "91611455-5589-5494-bede-2e4d9a95344b",
+    "filename": "10-Czech-Source-10.opus",
+    "bytes": 395807,
+    "sha256": "aa09ea8a9c237470a2a592259fc698a57f419bed751060d153b2a0b2974c238e",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "10 — Czech (unverified)",
+      "language": "Czech",
+      "version": "Source 10",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 10, 09:40.057–10:43.725 (63.668 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 10
+    }
+  },
+  {
+    "id": "53faf9c3-37b8-5340-8e72-87a891f7d41f",
+    "filename": "11-Unverified-Source-11.opus",
+    "bytes": 384264,
+    "sha256": "8898a0565b01e045225f80537dbc2d2321e73b8473041829704b6c87fe74824b",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "11 — Belum terverifikasi (unverified)",
+      "language": "Belum terverifikasi",
+      "version": "Source 11",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 11, 10:43.725–11:46.582 (62.857 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 11
+    }
+  },
+  {
+    "id": "cdeedcf6-e3ee-5a38-bd6e-cd8751c97dac",
+    "filename": "12-Dutch-Source-12.opus",
+    "bytes": 387911,
+    "sha256": "69d6af33d7642bae0de6a5287ef42a3bca957d42d116d0280881c209d1099117",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "12 — Dutch (unverified)",
+      "language": "Dutch",
+      "version": "Source 12",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 12, 11:46.582–12:48.403 (61.821 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 12
+    }
+  },
+  {
+    "id": "c0214cd6-2b0c-54e8-9ed5-001f2dc7d7da",
+    "filename": "13-Unverified-Source-13.opus",
+    "bytes": 411579,
+    "sha256": "b733ba73fa3127dfd6eaa2c23fef5d8fa1a9a13cbf5ad73f448abfab4711e203",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "13 — Belum terverifikasi (unverified)",
+      "language": "Belum terverifikasi",
+      "version": "Source 13",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 13, 12:48.403–13:49.905 (61.502 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 13
+    }
+  },
+  {
+    "id": "5a2b3dfc-7ef9-5574-b7e5-1fd38177245c",
+    "filename": "14-Estonian-Source-14.opus",
+    "bytes": 376853,
+    "sha256": "09f36e14ffef5c100d7196fcbfca8b65b4845c73a9c68970b10b8cdf96faf18d",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "14 — Estonian (unverified)",
+      "language": "Estonian",
+      "version": "Source 14",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 14, 13:49.905–14:52.583 (62.678 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 14
+    }
+  },
+  {
+    "id": "69d54c17-36fb-5756-8dd4-7d8555fd5c48",
+    "filename": "15-Portuguese-Version-02.opus",
+    "bytes": 369373,
+    "sha256": "c247dd4f3f594bb7bc7c083f62b3f3504c1a0214c677d4539f3e18d4395afccc",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "15 — Portuguese (unverified)",
+      "language": "Portuguese",
+      "version": "Version 02",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 15, 14:52.583–15:55.126 (62.543 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 15
+    }
+  },
+  {
+    "id": "1c7a8751-aaec-5393-83f9-2a6ff6f6edc5",
+    "filename": "16-Finnish-Source-16.opus",
+    "bytes": 382926,
+    "sha256": "ae9a2212d4681c4b77c1e15ead46fea765bf5848c317bcd111600835547b6433",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "16 — Finnish (unverified)",
+      "language": "Finnish",
+      "version": "Source 16",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 16, 15:55.126–16:57.975 (62.849 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 16
+    }
+  },
+  {
+    "id": "8d2b553a-fc4e-50d7-9843-8e51e073b55e",
+    "filename": "17-French-Source-17.opus",
+    "bytes": 404151,
+    "sha256": "1aff2163a9d63eb4fc503a1e7a5394cbe4d05d9ef1d3cc2887eeb2ed3053c705",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "17 — French (unverified)",
+      "language": "French",
+      "version": "Source 17",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 17, 16:57.975–18:03.272 (65.297 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 17
+    }
+  },
+  {
+    "id": "5bea4e24-6eb8-5654-82de-84ae67ee5291",
+    "filename": "18-Unverified-Source-18.opus",
+    "bytes": 391917,
+    "sha256": "49113e613c7a9809a7dd5201ebcd706c2866234e6cf224b529d920d74073cdda",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "18 — Belum terverifikasi (unverified)",
+      "language": "Belum terverifikasi",
+      "version": "Source 18",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 18, 18:03.272–19:08.515 (65.243 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 18
+    }
+  },
+  {
+    "id": "e90649b9-c48a-5901-9160-c9a187b034f7",
+    "filename": "19-Unverified-Source-19.opus",
+    "bytes": 443303,
+    "sha256": "392c58301615b0655694903213f8f89fc1d920ecf668d7125d7e897d57df18b3",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "19 — Belum terverifikasi (unverified)",
+      "language": "Belum terverifikasi",
+      "version": "Source 19",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 19, 19:08.515–20:18.211 (69.696 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 19
+    }
+  },
+  {
+    "id": "03a56715-5946-50e1-a241-503dcb057788",
+    "filename": "20-German-Source-20.opus",
+    "bytes": 386958,
+    "sha256": "5f80c0e23434968fbb803437581e632358b3d018b5808e322cd3ff0178ce8960",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "20 — German (unverified)",
+      "language": "German",
+      "version": "Source 20",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 20, 20:18.211–21:22.472 (64.261 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 20
+    }
+  },
+  {
+    "id": "8fab580b-1156-5e4f-863d-4b33476c60fc",
+    "filename": "21-Hebrew-Source-21.opus",
+    "bytes": 398942,
+    "sha256": "f180fe0b74059914139be2111edfeec743d23255b55379fe8c68a4bc943a6303",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "21 — Hebrew (unverified)",
+      "language": "Hebrew",
+      "version": "Source 21",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 21, 21:22.472–22:25.757 (63.285 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 21
+    }
+  },
+  {
+    "id": "cc7a02c4-c228-517f-8a34-4605b02a8f9d",
+    "filename": "22-Hindi-Source-22.opus",
+    "bytes": 372477,
+    "sha256": "949dac33c3aac15396981f4a68cd2e79ebb0665349b0b570e53568d50376ba54",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "22 — Hindi (unverified)",
+      "language": "Hindi",
+      "version": "Source 22",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 22, 22:25.757–23:28.582 (62.825 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 22
+    }
+  },
+  {
+    "id": "cceec5ef-0aa0-5aed-9dcd-67bc15dd2641",
+    "filename": "23-Hungarian-Source-23.opus",
+    "bytes": 385472,
+    "sha256": "7534d9562a8e04b6a4b7fc339626b3ace8c47f65046e1f139f89c9ed6d8558c3",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "23 — Hungarian (unverified)",
+      "language": "Hungarian",
+      "version": "Source 23",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 23, 23:28.582–24:31.471 (62.889 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 23
+    }
+  },
+  {
+    "id": "3415f7fa-779f-5c2b-9bb8-f9d57829757a",
+    "filename": "24-Unverified-Source-24.opus",
+    "bytes": 375292,
+    "sha256": "af4b83b740dd4805179aaa53e6e5d7e4f44a20bf151ec1dc065a93c3fcaedd42",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "24 — Belum terverifikasi (unverified)",
+      "language": "Belum terverifikasi",
+      "version": "Source 24",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 24, 24:31.471–25:36.290 (64.819 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 24
+    }
+  },
+  {
+    "id": "1262a615-0b40-59e9-a7cb-0b8c5827cf73",
+    "filename": "25-Unverified-Source-25.opus",
+    "bytes": 435032,
+    "sha256": "ba4643e1455c575c2e6da84440c2d50f39bf4b1f9af08958a298ad93e526749f",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "25 — Belum terverifikasi (unverified)",
+      "language": "Belum terverifikasi",
+      "version": "Source 25",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 25, 25:36.290–26:43.184 (66.894 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 25
+    }
+  },
+  {
+    "id": "40de00ef-9acd-5541-98f2-23434b9e87ca",
+    "filename": "26-Italian-Source-26.opus",
+    "bytes": 395798,
+    "sha256": "0c6d7c28bcf757121b4c1de62e84c5e231fd4016d9495fb7ebc3dcfb1c6ba96a",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "26 — Italian (unverified)",
+      "language": "Italian",
+      "version": "Source 26",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 26, 26:43.184–27:45.668 (62.484 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 26
+    }
+  },
+  {
+    "id": "9cbabde9-77b3-5988-978e-e5f4d7e49817",
+    "filename": "27-Japanese-Source-27.opus",
+    "bytes": 380803,
+    "sha256": "79b34d590b833c5d9d1c3a4a30be26fb1c6c88e0439142303bbd57c1c88e3258",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "27 — Japanese (unverified)",
+      "language": "Japanese",
+      "version": "Source 27",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 27, 27:45.668–28:49.665 (63.997 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 27
+    }
+  },
+  {
+    "id": "e6ebf36f-8334-50f9-8868-010e5c7349a6",
+    "filename": "28-Unverified-Source-28.opus",
+    "bytes": 396181,
+    "sha256": "b194e024a58d3c21ecf867157e1a48a5e184dd431b7aff7bc1ca0163397f1642",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "28 — Belum terverifikasi (unverified)",
+      "language": "Belum terverifikasi",
+      "version": "Source 28",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 28, 28:49.665–29:53.024 (63.359 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 28
+    }
+  },
+  {
+    "id": "f4c604b5-ab0c-5d04-880c-8e9c73192ca9",
+    "filename": "29-Korean-Source-29.opus",
+    "bytes": 409271,
+    "sha256": "e862c417e6088eea3e05a1b064d46a20cf83ac6cf02d43baa8e64edf3ccc7aca",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "29 — Korean (unverified)",
+      "language": "Korean",
+      "version": "Source 29",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 29, 29:53.024–30:58.766 (65.742 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 29
+    }
+  },
+  {
+    "id": "3e9a33a9-2cbd-55d5-b8f9-7ce76c429b1d",
+    "filename": "30-Spanish-Version-02.opus",
+    "bytes": 390901,
+    "sha256": "7e4c07233b297fbf7d3fd913c05e24983ac42877fa4097fd0fdce012b06016ff",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "30 — Spanish (unverified)",
+      "language": "Spanish",
+      "version": "Version 02",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 30, 30:58.766–32:03.860 (65.094 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 30
+    }
+  },
+  {
+    "id": "849c996e-cb39-5305-a371-2f53e1f3a972",
+    "filename": "31-Latvian-Version-01.opus",
+    "bytes": 373303,
+    "sha256": "2056677434c3c9325601b4352324e5f790ddf09c4ed10a7aa1968dda450850e0",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "31 — Latvian (unverified)",
+      "language": "Latvian",
+      "version": "Version 01",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 31, 32:03.860–33:06.218 (62.358 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 31
+    }
+  },
+  {
+    "id": "b6e080f5-8ed8-5001-a9f6-d6f40cf561f5",
+    "filename": "32-Latvian-Version-02.opus",
+    "bytes": 360702,
+    "sha256": "38a6aa44e40aa7fbefc16e08f2e208f05471557579457db65734d890bfdb2518",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "32 — Latvian (unverified)",
+      "language": "Latvian",
+      "version": "Version 02",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 32, 33:06.218–34:07.686 (61.468 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 32
+    }
+  },
+  {
+    "id": "ba178076-e1dd-52ea-ac7b-a2b9acb63d88",
+    "filename": "33-Unverified-Source-33.opus",
+    "bytes": 379582,
+    "sha256": "5b4bfaa54f164c1626169c3047595f4153fc1743c8b2e179761472e234f18370",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "33 — Belum terverifikasi (unverified)",
+      "language": "Belum terverifikasi",
+      "version": "Source 33",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 33, 34:07.686–35:11.082 (63.396 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 33
+    }
+  },
+  {
+    "id": "8c6de326-2441-502a-b6ff-c37c376ea553",
+    "filename": "34-Mandarin-Chinese-Source-34.opus",
+    "bytes": 379695,
+    "sha256": "5263609b3f4633f962781fd5d6253aa554d9af8dc14999a934d25d223687573a",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "34 — Mandarin-Chinese (unverified)",
+      "language": "Mandarin-Chinese",
+      "version": "Source 34",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 34, 35:11.082–36:12.273 (61.191 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 34
+    }
+  },
+  {
+    "id": "644bbaad-1f4d-5d23-9697-43dc08000cec",
+    "filename": "35-Unverified-Source-35.opus",
+    "bytes": 411942,
+    "sha256": "00b37ea3ec98c7be16a5c81d625247f32d81dcb1a37861775e66d20dc87dc3cd",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "35 — Belum terverifikasi (unverified)",
+      "language": "Belum terverifikasi",
+      "version": "Source 35",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 35, 36:12.273–37:14.612 (62.339 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 35
+    }
+  },
+  {
+    "id": "8503b769-11f0-53ad-9bb1-af1e9a56bc53",
+    "filename": "36-Unverified-Source-36.opus",
+    "bytes": 392246,
+    "sha256": "f74b3fc520d6ea17e12c94106fdf6dff6e1b9ae0eaf76dca6aa8e990d01f7986",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "36 — Belum terverifikasi (unverified)",
+      "language": "Belum terverifikasi",
+      "version": "Source 36",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 36, 37:14.612–38:17.121 (62.509 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 36
+    }
+  },
+  {
+    "id": "eece0c5d-dc1d-5ae0-98c8-408046447360",
+    "filename": "37-Persian-Version-01.opus",
+    "bytes": 422204,
+    "sha256": "da4657230f57531eae93f15130108628aca71a8f0971793090ff881b4ffc896d",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "37 — Persian (unverified)",
+      "language": "Persian",
+      "version": "Version 01",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 37, 38:17.121–39:21.690 (64.569 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 37
+    }
+  },
+  {
+    "id": "fad51110-bdc5-54b3-90f4-212cab69c054",
+    "filename": "38-Persian-Version-02.opus",
+    "bytes": 438520,
+    "sha256": "b9bee7bb38d1b202670176aa48111682f1a04da7f0d11682d05c69aa9d5b651a",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "38 — Persian (unverified)",
+      "language": "Persian",
+      "version": "Version 02",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 38, 39:21.690–40:27.806 (66.116 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 38
+    }
+  },
+  {
+    "id": "41e6f5de-7c3e-5074-87e7-f952771c0e46",
+    "filename": "39-Persian-Version-03.opus",
+    "bytes": 481493,
+    "sha256": "f2dadc5617fb4ee945d88f6b72035dc0f50593c23464bb9f4dd06b9bdfb7796b",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "39 — Persian (unverified)",
+      "language": "Persian",
+      "version": "Version 03",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 39, 40:27.806–41:33.103 (65.297 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 39
+    }
+  },
+  {
+    "id": "ae793055-eccf-5cd9-9251-c12d3238fc19",
+    "filename": "40-Polish-Source-40.opus",
+    "bytes": 408506,
+    "sha256": "038ec66ed2e36532eb8e6d1b0450bd88f68534968c59b8d7cf5083be087e59a2",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "40 — Polish (unverified)",
+      "language": "Polish",
+      "version": "Source 40",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 40, 41:33.103–42:35.429 (62.326 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 40
+    }
+  },
+  {
+    "id": "11e4a3c8-2daf-5412-94c8-ea7dbc8d4caf",
+    "filename": "41-Romanian-Source-41.opus",
+    "bytes": 409766,
+    "sha256": "6513173ac30e49d5323c8d25d8e3d2da8fdc10de0b8a9afcde594476290f8738",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "41 — Romanian (unverified)",
+      "language": "Romanian",
+      "version": "Source 41",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 41, 42:35.429–43:37.074 (61.645 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 41
+    }
+  },
+  {
+    "id": "de44db12-a3fa-5f02-8b9e-be76d2346240",
+    "filename": "42-Russian-Version-01.opus",
+    "bytes": 393120,
+    "sha256": "87c5f9d79aba6aa88149faa18264ad712571c0a011e16091935f97d393630246",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "42 — Russian (unverified)",
+      "language": "Russian",
+      "version": "Version 01",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 42, 43:37.074–44:42.241 (65.167 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 42
+    }
+  },
+  {
+    "id": "d105649d-4af2-565e-8b11-b7aaaddd3b73",
+    "filename": "43-Russian-Version-02.opus",
+    "bytes": 381751,
+    "sha256": "51dc8abf910c2a999b2c7bf0d0c91310aeb6a2df7974654baea3c372507ae80a",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "43 — Russian (unverified)",
+      "language": "Russian",
+      "version": "Version 02",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 43, 44:42.241–45:45.085 (62.844 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 43
+    }
+  },
+  {
+    "id": "09dcff5c-964a-591b-9a02-8e78ffcc23af",
+    "filename": "44-Unverified-Source-44.opus",
+    "bytes": 387458,
+    "sha256": "2ba0bae04893bdbf13caf316fdf2ae4528a6f69e1070cc63319b40fa96f36dc5",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "44 — Belum terverifikasi (unverified)",
+      "language": "Belum terverifikasi",
+      "version": "Source 44",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 44, 45:45.085–46:50.199 (65.114 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 44
+    }
+  },
+  {
+    "id": "2a85306b-61ed-509f-bd54-5b10599ac3bf",
+    "filename": "45-Unverified-Source-45.opus",
+    "bytes": 381504,
+    "sha256": "e14c5d01e010b4f963bf814dac3d3e570142a2eb38cc05d6b24cc92f746fa74e",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "45 — Belum terverifikasi (unverified)",
+      "language": "Belum terverifikasi",
+      "version": "Source 45",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 45, 46:50.199–47:52.324 (62.125 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 45
+    }
+  },
+  {
+    "id": "d0327f2c-b76e-57c4-a62d-178e81cb2547",
+    "filename": "46-Unverified-Source-46.opus",
+    "bytes": 371726,
+    "sha256": "6a235f106cd824bc8160b8d2c1d8d1c8e5b6b4b1b1895e2ca9a4f00e476d4a49",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "46 — Belum terverifikasi (unverified)",
+      "language": "Belum terverifikasi",
+      "version": "Source 46",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 46, 47:52.324–48:54.803 (62.479 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 46
+    }
+  },
+  {
+    "id": "996b73c1-2f03-5e91-bbb1-fc6de093c157",
+    "filename": "47-Swedish-Source-47.opus",
+    "bytes": 368886,
+    "sha256": "1dd4f30795015c093de83f50d4fc66f49492d8408f286ebc6887713805e10cee",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "47 — Swedish (unverified)",
+      "language": "Swedish",
+      "version": "Source 47",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 47, 48:54.803–49:57.200 (62.397 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 47
+    }
+  },
+  {
+    "id": "d5981a1d-23af-5cf4-8ea4-61abee8a467e",
+    "filename": "48-Thai-Source-48.opus",
+    "bytes": 396444,
+    "sha256": "f252939de062be1c477eec0b1668e8d9aac162c0a32dbb1913aaefe79aa2ca92",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "48 — Thai (unverified)",
+      "language": "Thai",
+      "version": "Source 48",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 48, 49:57.200–51:02.434 (65.234 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 48
+    }
+  },
+  {
+    "id": "7cb30dc1-763d-5a94-8efb-7ea0fc933721",
+    "filename": "49-Turkish-Source-49.opus",
+    "bytes": 421529,
+    "sha256": "ff945a84c6c5c708661c2d2319a2cf81f739c5150cc26fa3033cf0c0c564e503",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "49 — Turkish (unverified)",
+      "language": "Turkish",
+      "version": "Source 49",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 49, 51:02.434–52:06.153 (63.719 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 49
+    }
+  },
+  {
+    "id": "b7cef10e-c662-5e43-9c7a-c1b61f936ab5",
+    "filename": "50-Ukrainian-Version-01.opus",
+    "bytes": 395535,
+    "sha256": "ba2ba7f4d03cb0a19c470fe30c127420c7f1356438f4d775d4dc1917738af56b",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "50 — Ukrainian (unverified)",
+      "language": "Ukrainian",
+      "version": "Version 01",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 50, 52:06.153–53:07.301 (61.148 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 50
+    }
+  },
+  {
+    "id": "2571175d-4525-5e77-a671-c7b6515925b3",
+    "filename": "51-Ukrainian-Version-02.opus",
+    "bytes": 377849,
+    "sha256": "174290f7c2102c25e5d41829eea077f73ef6fa546b67b1dc113019391e5a15cd",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "51 — Ukrainian (unverified)",
+      "language": "Ukrainian",
+      "version": "Version 02",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 51, 53:07.301–54:12.723 (65.422 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 51
+    }
+  },
+  {
+    "id": "563e9ed3-f4b2-57ab-822a-cb112fabb4cd",
+    "filename": "52-Vietnamese-Source-52.opus",
+    "bytes": 372483,
+    "sha256": "3393e9a5d3c09f11a5c839c6b5a23e371b830c203c2cf228bf02ed041a67fb85",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "52 — Vietnamese (unverified)",
+      "language": "Vietnamese",
+      "version": "Source 52",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 52, 54:12.723–55:15.033 (62.310 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 52
+    }
+  },
+  {
+    "id": "a8cd2f82-9c92-5f7a-abf9-640c3ec1bae5",
+    "filename": "53-Unverified-Source-53.opus",
+    "bytes": 367039,
+    "sha256": "87e902ae2f219494da7b9d2b04e37ec9a5d41a59d420b01a626209eb481c20c4",
+    "record": {
+      "song_key": "best-day-ever",
+      "title": "53 — Belum terverifikasi (unverified)",
+      "language": "Belum terverifikasi",
+      "version": "Source 53",
+      "broadcaster": "",
+      "credits": "",
+      "description": "Source segment 53, 55:15.033–56:17.460 (62.427 s). Language label provisional; broadcaster/territory unverified. Boundaries reviewed visually, not manually auditioned. Review audio and identification before publication.",
+      "lyrics": "",
+      "subtitles": "",
+      "sort_order": 53
+    }
+  }
+]
